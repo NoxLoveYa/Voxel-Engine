@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\Project\Voxel-Engine\CMakeFiles\e67b9d9a475b72e94fbb3ed32d43cbec\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{E78C52AC-10AC-3EE1-85A8-E401D48C8508}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
