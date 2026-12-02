@@ -2,6 +2,6 @@
 
 void Voxel::Loop()
 {
-    renderer.render("P3\n3 1\n255\n255 0 0 0 255 0 0 0 255");
+    renderer.render_loop();
     file.write("test_output.ppm", renderer.getRenderedData());
 }
