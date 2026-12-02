@@ -1,7 +1,7 @@
 #pragma once
 
-#include "file.h"
-#include "renderer.h"
+#include "helpers/file.h"
+#include "render/renderer.h"
 
 class Voxel
 {
