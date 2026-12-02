@@ -1,7 +1,9 @@
 #include <iostream>
+#include "voxel.h"
 
 int main()
 {
-    std::cout << "Voxel Engine\n";
+    Voxel voxel = Voxel();
+    voxel.Loop();
     return 0;
 }
