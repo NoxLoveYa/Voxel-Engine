@@ -2,9 +2,12 @@
 
 #include <string>
 #include <sstream>
+#include <vector>
 
 #include "math/vector2.h"
 #include "math/vector3.h"
+
+#include "render/camera/camera.h"
 
 class Renderer
 {
@@ -22,7 +25,8 @@ private:
     std::string renderedData;
 
     Vector2<int> resolution = Vector2<int>(800, 600);
-    Vector2<int> viewportSize = Vector2<int>(1920, 1080);
 
-    Vector3<int> backgroundColor = Vector3<int>(255, 255, 255);
+    Vector3<int> backgroundColor = Vector3<int>(135, 206, 235); // sky blue
+
+    Camera camera;
 };
