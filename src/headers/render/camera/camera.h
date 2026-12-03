@@ -1,6 +1,7 @@
 #pragma once
 
 #include "math/vector3.h"
+#include "render/ray.h"
 
 // Convention: +X right, +Y up, +Z forward. yaw = 0, pitch = 0 looks down +Z.
 // Angles are in degrees.
@@ -17,6 +18,11 @@ public:
 
     void setFOV(float fov);
     float getFOV() const;
+
+    // Ray through a point of the image. u, v in [0, 1], (0, 0) = top-left corner;
+    // pass pixel centres: u = (px + 0.5) / width, v = (py + 0.5) / height.
+    // aspect = width / height. The direction is normalized.
+    Ray getRay(float u, float v, float aspect) const;
 
     const Vec3f &getForward() const;
     const Vec3f &getRight() const;

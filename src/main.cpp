@@ -3,7 +3,7 @@
 
 int main()
 {
-    Voxel voxel = Voxel();
-    voxel.Loop();
+    VoxelEngine engine;
+    engine.Loop();
     return 0;
 }
